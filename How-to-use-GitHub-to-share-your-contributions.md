@@ -1,15 +1,13 @@
-# How to use GitHub to share your contributions
-
-## Step 1: Create a GitHub account
+### Step 1: Create a GitHub account
 If you already have one go to next step. 
 Otherwise, go to https://github.com/ and create a new account.
 
-## Step 2: Fork the project
+### Step 2: Fork the project
 After you've made login, go to https://github.com/ConoscereLinux/django-conoscerelinux
 On the top-left part of the repository, click on `Fork`, this will create a connected 
 copy of the principal repository inside your account
 
-## Step 3: clone the fork
+### Step 3: clone the fork
 Go to your repositories, find the fork you just create and click on the green button 
 `Code <>` and use one of the three option to clone the repository (personally I suggest 
 using SSH, but you'll need to create an RSA key)
@@ -19,7 +17,7 @@ the repository in your environment
 
 For more info: https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
 
-## Step 4: (optional) create a new branch
+### Step 4: (optional) create a new branch
 Inside your fork you will find a `develop` branch which is at the same commit as the 
 `develop` branch in main repository.
 
@@ -38,10 +36,10 @@ $ git checkout 'features/example'
 $ git push
 ```
 
-## Step 5: make some changes
+### Step 5: make some changes
 The title is self explainatory
 
-## Step 6: Create Pull Request
+### Step 6: Create Pull Request
 After you're satisfied with the changes to back to GitHub.
 - Go to the main repo or inside your fork and go to `Pull Requests`
 - Select on the left the `develop` branch in main repository (`ConoscereLinux/django-conoscerelinux`)
